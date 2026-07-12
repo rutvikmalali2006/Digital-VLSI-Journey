@@ -1,0 +1,20 @@
+# Vivado generated directories
+.Xil/
+.cache/
+.hw/
+.ip_user_files/
+.runs/
+.sim/
+
+# Vivado log files
+*.jou
+*.log
+*.str
+*.wdb
+*.pb
+
+# Backup files
+*.backup
+
+# Windows
+Thumbs.db
