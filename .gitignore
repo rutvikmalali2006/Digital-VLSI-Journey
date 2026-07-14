@@ -1,20 +1,27 @@
-# Vivado generated directories
-.Xil/
-.cache/
-.hw/
-.ip_user_files/
-.runs/
-.sim/
+#################################################
+# Vivado Generated Files
+#################################################
 
-# Vivado log files
+# Project directories
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+.Xil/
+
+# Vivado Logs
 *.jou
 *.log
 *.str
-*.wdb
 *.pb
+*.wdb
 
-# Backup files
-*.backup
+# Simulation
+xsim.dir/
 
 # Windows
 Thumbs.db
+
+# Linux/Mac
+.DS_Store
